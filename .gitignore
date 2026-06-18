@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+*.bak
+
+# Runtime secrets/configs (load locally, never commit real credentials)
+*.env
+test/
+.DS_Store
+CLAUDE.md
